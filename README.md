@@ -1,30 +1,42 @@
+![Le Coup Sûr — Football, Turf, Loto Foot et loteries](./docs/lecoupsur.svg)
+
 # Le Coup Sûr
 
-[Ouvrir le site](https://lecoupsur.com/) · [Installer sur mon téléphone](https://lecoupsur.com/app) · [Contacter le support](https://lecoupsur.com/support)
+[**Ouvrir le site**](https://lecoupsur.com/) · [Voir la démonstration](https://lecoupsur.com/demo) · [Installer sur mobile](https://lecoupsur.com/app) · [Mon compte](https://lecoupsur.com/client)
 
-Retrouvez les résultats des loteries, le programme du Quinté+ et les rencontres sportives.
+Suivez les rencontres sportives et les courses du jour, préparez une grille Loto Foot ou comparez vos numéros aux tirages publiés.
 
-## Consulter les résultats
+## Football, courses et direct
 
-| Jeu | Accès |
+| Rubrique | Ce que vous pouvez faire |
 | --- | --- |
-| Amigo | [Historique et simulation](https://lecoupsur.com/amigo#archives-officielles) |
-| Keno | [Tirage du soir](https://lecoupsur.com/keno) |
-| Loto | [Résultats et archives](https://lecoupsur.com/loto) |
-| EuroMillions | [Résultats et archives](https://lecoupsur.com/euromillions) |
+| [Football et autres sports](https://lecoupsur.com/foot) | Chercher une équipe, filtrer les matchs par jour ou par ligue, suivre les rencontres en direct et consulter les confrontations. |
+| [Turf et Quinté+](https://lecoupsur.com/turf) | Parcourir les réunions du jour et ouvrir une course pour comparer partants, casaques et cotes disponibles. |
+| [Loto Foot](https://lecoupsur.com/lotofoot) | Choisir le format 7, 8, 12, 14 ou 15, composer ses signes 1, N et 2, puis consulter le réducteur ou les archives. |
+| [Salon Live](https://lecoupsur.com/live) | Retrouver les publications par sport, par course ou par ticket et distinguer les arrivées provisoires des résultats définitifs. |
+| [Arène Pronos](https://lecoupsur.com/arene) | Sélectionner une rencontre de football, de tennis ou de basket et suivre le classement en points. |
 
-## Comparer une grille Amigo
+La page multisports propose aussi des filtres pour le basket NBA, le hockey NHL, le football américain et le rugby. Les rencontres affichées dépendent du programme disponible.
 
-1. Dans l’historique, choisissez sept numéros différents de 1 à 28.
-2. Sélectionnez une période ou consultez les tirages d’une date précise.
-3. Triez les résultats par gain ou choisissez les montants à afficher.
+## Loteries
 
-La simulation utilise une mise de 2 € par tirage. Le bilan net correspond à la somme des gains bruts diminuée des mises. Les résultats passés ne garantissent aucun gain. Jeux réservés aux personnes majeures.
+| Jeu | Accès direct |
+| --- | --- |
+| [Loto](https://lecoupsur.com/loto) | Dernier tirage, numéro Chance et archives |
+| [EuroMillions](https://lecoupsur.com/euromillions) | Résultats, étoiles et historique |
+| [Keno](https://lecoupsur.com/keno) | Tirage du soir, multiplicateur et résultats précédents |
+| [Amigo](https://lecoupsur.com/amigo#archives-officielles) | Historique par date, grille personnelle et tri des gains à 2 € |
 
-## Aide et signalement
+[Comparer une grille Amigo](./docs/guide.md#comparer-une-grille-amigo) · [Accéder aux grilles gratuites](https://lecoupsur.com/#grilles-gratuites) · [Lire le guide des rubriques](./docs/guide.md)
 
-Pour signaler une erreur, indiquez le jeu, la date et le numéro du tirage au [support du site](https://lecoupsur.com/support). Pour un problème de sécurité, consultez la [procédure de signalement](./SECURITY.md).
+## Compte et assistance
 
-## Droits d’auteur
+Certaines analyses et statistiques nécessitent un accès VIP. Les grilles gratuites sont proposées après une annonce interne, dans la limite de cinq par jour et par navigateur.
 
-© 2026 Le Coup Sûr · Tous droits réservés. Consultez les [conditions de réutilisation](./LICENSE) et les [mentions légales](https://lecoupsur.com/mentions-legales#droits-auteur).
+- [Consulter les formules VIP](https://lecoupsur.com/tarifs) et [gérer son compte](https://lecoupsur.com/client).
+- [Contacter le support](https://lecoupsur.com/support) ou [signaler un problème de sécurité](./SECURITY.md).
+- [Mentions légales](https://lecoupsur.com/mentions-legales) · [Conditions générales de vente](https://lecoupsur.com/cgv) · [Confidentialité](https://lecoupsur.com/confidentialite)
+
+Jeux d’argent réservés aux personnes majeures. Les simulations et les résultats passés ne garantissent aucun gain.
+
+© 2026 Le Coup Sûr · Tous droits réservés. [Conditions de réutilisation](./LICENSE).
